@@ -1,0 +1,13 @@
+# Dataset (about 100,000 files) and archive
+aclImdb/
+aclImdb_v1.tar.gz
+
+# Model checkpoints (attach to a GitHub Release instead if they are large)
+*.pt
+
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
